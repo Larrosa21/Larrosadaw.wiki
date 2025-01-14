@@ -1,0 +1,1 @@
+Aquesta és una prova pel ex7 d'entorns.
